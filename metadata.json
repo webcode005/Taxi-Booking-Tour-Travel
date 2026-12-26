@@ -1,0 +1,6 @@
+{
+  "name": "SY Taxi Touring",
+  "description": "Explore SY with a Local. Private island tours, airport transfers, cruise excursions, Turkish-language tours, and luggage transfers in Mahé, SY — powered by SY Ride.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
